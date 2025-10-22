@@ -1,0 +1,7 @@
+/Users/mcaleg2006/RiderProjects/Delegation/WebApplication/obj/Debug/net9.0/WebApplication.csproj.AssemblyReference.cache
+/Users/mcaleg2006/RiderProjects/Delegation/WebApplication/obj/Debug/net9.0/WebApplication.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mcaleg2006/RiderProjects/Delegation/WebApplication/obj/Debug/net9.0/WebApplication.AssemblyInfoInputs.cache
+/Users/mcaleg2006/RiderProjects/Delegation/WebApplication/obj/Debug/net9.0/WebApplication.AssemblyInfo.cs
+/Users/mcaleg2006/RiderProjects/Delegation/WebApplication/obj/Debug/net9.0/WebApplication.csproj.CoreCompileInputs.cache
+/Users/mcaleg2006/RiderProjects/Delegation/WebApplication/obj/Debug/net9.0/WebApplication.MvcApplicationPartsAssemblyInfo.cs
+/Users/mcaleg2006/RiderProjects/Delegation/WebApplication/obj/Debug/net9.0/WebApplication.MvcApplicationPartsAssemblyInfo.cache

@@ -1,0 +1,14 @@
+/Users/mcaleg2006/RiderProjects/Delegation/Delegation/bin/Debug/net9.0/Delegation
+/Users/mcaleg2006/RiderProjects/Delegation/Delegation/bin/Debug/net9.0/Delegation.deps.json
+/Users/mcaleg2006/RiderProjects/Delegation/Delegation/bin/Debug/net9.0/Delegation.runtimeconfig.json
+/Users/mcaleg2006/RiderProjects/Delegation/Delegation/bin/Debug/net9.0/Delegation.dll
+/Users/mcaleg2006/RiderProjects/Delegation/Delegation/bin/Debug/net9.0/Delegation.pdb
+/Users/mcaleg2006/RiderProjects/Delegation/Delegation/obj/Debug/net9.0/Delegation.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mcaleg2006/RiderProjects/Delegation/Delegation/obj/Debug/net9.0/Delegation.AssemblyInfoInputs.cache
+/Users/mcaleg2006/RiderProjects/Delegation/Delegation/obj/Debug/net9.0/Delegation.AssemblyInfo.cs
+/Users/mcaleg2006/RiderProjects/Delegation/Delegation/obj/Debug/net9.0/Delegation.csproj.CoreCompileInputs.cache
+/Users/mcaleg2006/RiderProjects/Delegation/Delegation/obj/Debug/net9.0/Delegation.dll
+/Users/mcaleg2006/RiderProjects/Delegation/Delegation/obj/Debug/net9.0/refint/Delegation.dll
+/Users/mcaleg2006/RiderProjects/Delegation/Delegation/obj/Debug/net9.0/Delegation.pdb
+/Users/mcaleg2006/RiderProjects/Delegation/Delegation/obj/Debug/net9.0/Delegation.genruntimeconfig.cache
+/Users/mcaleg2006/RiderProjects/Delegation/Delegation/obj/Debug/net9.0/ref/Delegation.dll
